@@ -14,7 +14,7 @@ A tool for analyzing and segmenting floor plan images with room type classificat
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/floorplan-analyzer.git
+git clone https://github.com/LuongManhTu/Floor_Plan.git
 cd floorplan-analyzer
 ```
 
@@ -23,11 +23,6 @@ cd floorplan-analyzer
 ```bash
 pip install -r requirements.txt
 ```
-
-3. Download the pre-trained weights:
-
-- YOLO segmentation model: `weights/last2_25_2_epoch20.pt`
-- Room classification model: `weights/segment/clip.pth`
 
 ## Project Structure
 
